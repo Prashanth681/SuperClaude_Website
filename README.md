@@ -1,255 +1,215 @@
+# SuperClaude v3
 
-# SuperClaude v3 Website Project
-[![Website Preview](https://img.shields.io/badge/Visit-Website-blue?style=for-the-badge&logo=google-chrome)](https://superclaude-org.github.io/SuperClaude_Website/)
+A framework that extends Claude Code with 16 specialized commands, smart personas, and MCP server integration.
 
-This is the official website for SuperClaude v3, a framework that extends Claude Code with specialized commands, personas, and MCP server integration.
+[![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![PyPI version](https://img.shields.io/pypi/v/SuperClaude.svg)](https://pypi.org/project/SuperClaude/)
+[![GitHub stars](https://img.shields.io/github/stars/NomenAK/SuperClaude?style=social)](https://github.com/NomenAK/SuperClaude)
+[![GitHub issues](https://img.shields.io/github/issues/NomenAK/SuperClaude)](https://github.com/NomenAK/SuperClaude/issues)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/NomenAK/SuperClaude/blob/master/CONTRIBUTING.md)
 
-## About This Website
+---
 
-This website serves as the main landing page and documentation hub for SuperClaude v3. It provides:
+⚠️ **Fresh Out of Beta!**
 
-- **Project Overview**: Introduction to SuperClaude v3 and its capabilities
-- **Installation Guide**: Step-by-step installation instructions with copy buttons
-- **Features Showcase**: Detailed breakdown of 16 specialized commands and smart personas
-- **Contributors Board**: Recognition of project contributors and community members
-- **Documentation Links**: Direct links to comprehensive guides and resources after installation
+This is an initial release - bugs may occur as we continue improving. Perfect for experimentation and development workflows! 😊
 
-## Website Features
+---
 
-### 🎨 Design & UX
-- **Responsive Design**: Fully compatible with mobile and desktop devices
-- **Modern UI**: Clean, professional design with SuperClaude's brown/orange color scheme
-- **Interactive Elements**: Hover effects, smooth scrolling, and mobile-friendly navigation
-- **Accessibility**: Semantic HTML and proper contrast ratios
+## What Makes SuperClaude v3 Special?
 
-### 📱 Mobile Compatibility
-- Mobile-first responsive design
-- Collapsible navigation menu for small screens
-- Optimized touch targets and readable text sizes
-- Stackable layouts that work on all device sizes
+Built from the ground up with a focus on simplicity, reliability, and performance.
 
-### 🔗 Interactive Components
-- **Copy Buttons**: One-click copy functionality for all installation commands
-- **Clickable Badges**: Direct links to GitHub, PyPI, and project resources with hover effects
-- **Contributors Board**: Interactive contributor profiles with GitHub integration
-- **Navigation**: Smooth scrolling navigation with sticky header
-- **External Links**: Proper targeting and security attributes
-- **Documentation Links**: Quick access to guides after installation section
+- **16 Specialized Commands**: Essential commands for the most common development tasks like `/sc:implement`, `/sc:build`, `/sc:design`, `/sc:analyze`, `/sc:troubleshoot`, `/sc:test`, and `/sc:improve`.
+- **Smart Personas**: Domain specialists that jump in when relevant, such as 🏗️ `architect` for systems design, 🎨 `frontend` for UI/UX focus, and 🛡️ `security` for vulnerability analysis.
+- **MCP Server Integration**: External tools that connect when useful, including `Context7` for official docs, `Sequential` for multi-step thinking, and `Magic` for UI components.
 
-### 🎯 Technical Features
-- **SEO Optimized**: Meta tags, Open Graph properties, and semantic markup
-- **Performance**: Optimized images and external resources
-- **Cross-browser**: Compatible with modern browsers
-- **Standards Compliant**: Valid HTML5 and modern CSS
-- **JavaScript Functionality**: Copy-to-clipboard and smooth interactions
+---
 
-## Project Structure
+## What's Working Well
 
-```
-SuperClaude-Website/
-├── css/
-│   └── styles.css              # Main stylesheet with all custom styles
-├── js/
-│   ├── main.js                 # Core functionality and event handlers
-│   └── components.js           # Reusable UI components
-├── assets/
-│   ├── icons/
-│   │   └── favicon.ico         # Favicon placeholder
-│   └── images/
-│       └── logo2.png          # SuperClaude logo
-├── docs/
-│   └── README-STRUCTURE.md     # This file - project structure documentation
-├── index.html                  # Main website file
-├── style.css                   # Legacy styles file (backward compatibility)
-├── script.js                   # Legacy script file (backward compatibility)
-├── README.md       # Website project documentation
-```
+- Installation suite (rewritten from ground up)
+- Core framework with 9 documentation files
+- 16 slash commands for development tasks
+- MCP server integration (Context7, Sequential, Magic, Playwright)
+- Unified CLI installer for easy setup
 
+---
 
-## Content Sections
+## Known Issues
 
-1. **Hero Section**: Project introduction with logo and key features
-2. **Features Overview**: What makes SuperClaude v3 special
-3. **Installation Guide**: Two-step installation process with copy buttons
-4. **Documentation Links**: Quick access to all guides and resources
-5. **Commands Section**: Overview of 16 specialized commands
-6. **Personas Section**: Smart AI specialists explanation
-7. **Contributors Board**: Team recognition and community
-8. **FAQ Section**: Common questions and answers
-9. **Footer**: Links to documentation and resources
+- Initial release - bugs are expected
+- Some features may not work perfectly yet
+- Documentation is still being improved
+- Hooks system was removed (coming back in v4)
 
-## New Interactive Features
+---
 
-### 📋 Copy Functionality
-- **Installation Commands**: One-click copy for all installation methods
-- **Visual Feedback**: Hover effects reveal copy buttons
-- **Multiple Installation Options**: Copy buttons for PyPI, Git clone, and installer commands
-- **Mobile Optimized**: Touch-friendly copy buttons on all devices
+## Installation Guide
 
-### 📚 Documentation Integration
-After the installation section, users get quick access to:
-- **User Guide**: Complete overview and getting started
-- **Commands Guide**: All 16 slash commands explained
-- **Personas Guide**: Understanding the persona system
-- **Flags Guide**: Command flags and options
-- **Installation Guide**: Detailed installation instructions
+Two-step process: Install the package, then run the installer.
 
-## Technologies Used
+### 1. Install the Package
 
-- **HTML5**: Semantic markup and modern web standards
-- **CSS3**: Custom styling with Tailwind CSS framework
-- **JavaScript**: Interactive functionality and smooth UX
-- **External Resources**:
-  - Tailwind CSS (via CDN)
-  - Font Awesome Icons
-  - Chart.js (for future analytics)
-  - GitHub API (for contributor data)
-
-## Styling Approach
-
-The website uses a custom color scheme based on SuperClaude's branding:
-- **Primary**: `#8B4513` (Saddle Brown)
-- **Secondary**: `#A0522D` (Sienna)
-- **Accent**: `#CD853F` (Peru)
-- **Light**: `rgba(139, 69, 19, 0.08)` (Transparent brown)
-
-### Custom CSS Classes
-```css
-.gradient-text {
-    background: linear-gradient(135deg, #8B4513, #CD853F);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-}
-
-.installation-step {
-    background: linear-gradient(135deg, rgba(139, 69, 19, 0.05), rgba(205, 133, 63, 0.03));
-    border-left: 4px solid #CD853F;
-}
-
-.badge-link {
-    transition: all 0.2s ease;
-}
-
-.badge-link:hover {
-    transform: scale(1.05);
-}
-```
-
-## JavaScript Features
-
-### Copy to Clipboard Function
-```javascript
-function copyToClipboard(text) {
-    navigator.clipboard.writeText(text).then(function() {
-        // Success feedback
-    });
-}
-```
-
-### Interactive Elements
-- Hover effects for copy buttons
-- Smooth transitions
-- Mobile-responsive interactions
-- Visual feedback for user actions
-
-## Key URLs Referenced
-
-### Documentation
-- [User Guide](https://github.com/NomenAK/SuperClaude/blob/master/Docs/superclaude-user-guide.md)
-- [Commands Guide](https://github.com/NomenAK/SuperClaude/blob/master/Docs/commands-guide.md)
-- [Installation Guide](https://github.com/NomenAK/SuperClaude/blob/master/Docs/installation-guide.md)
-- [Personas Guide](https://github.com/NomenAK/SuperClaude/blob/master/Docs/personas-guide.md)
-- [Flags Guide](https://github.com/NomenAK/SuperClaude/blob/master/Docs/flags-guide.md)
-
-### Project Resources
-- [GitHub Repository](https://github.com/NomenAK/SuperClaude)
-- [PyPI Package](https://pypi.org/project/SuperClaude/)
-- [Contributors](https://github.com/NomenAK/SuperClaude/graphs/contributors)
-- [Issues](https://github.com/NomenAK/SuperClaude/issues)
-- [Contributing Guide](https://github.com/NomenAK/SuperClaude/blob/master/CONTRIBUTING.md)
-
-## Featured Contributors
-
-- **NomenAK**: Project Creator & Lead Developer
-- **Mithun Gowda B (mithun50)**: Collaborator & Contributor
-
-## Installation Commands Supported
-
-The website provides copy buttons for various installation methods:
-
-### Package Installation
+**Option A: From PyPI (Recommended)**
 ```bash
 uv add SuperClaude
 ```
 
-### Git Installation  
+**Option B: From Source**
 ```bash
 git clone https://github.com/NomenAK/SuperClaude.git
 cd SuperClaude
 uv sync
 ```
 
-### Setup Commands
+> ⚠️ **Note**: Make sure the `.venv` is activated before running any commands like `SuperClaude`.
 ```bash
-python3 -m SuperClaude install
+source .venv/bin/activate # ✅ Activate the virtual environment
+```
+
+### 2. Run the Installer
+```bash
+# Quick setup (recommended)
 SuperClaude install
-python3 SuperClaude install
-```
 
-### Installation Options
-```bash
+# Interactive selection
 SuperClaude install --interactive
-SuperClaude install --minimal
+
+# Developer setup
 SuperClaude install --profile developer
-SuperClaude install --help
 ```
-
-## Development Notes
-
-This website is designed to be:
-- **Informative**: Comprehensive overview of SuperClaude v3
-- **Accessible**: Works for all users regardless of device or ability
-- **Interactive**: Copy buttons and smooth user experience
-- **Maintainable**: Clean code structure for easy updates
-- **Professional**: Reflects the quality and seriousness of the SuperClaude project
-
-## Future Enhancements
-
-Potential improvements for future versions:
-- **Dark Mode Toggle**: User preference for dark/light themes
-- **Live Demo**: Interactive command demonstration
-- **Search Functionality**: Quick search through documentation
-- **Multilingual Support**: International accessibility
-- **Performance Analytics**: User interaction tracking
-
-## Browser Compatibility
-
-Tested and optimized for:
-- **Chrome 90+**
-- **Firefox 88+**
-- **Safari 14+**
-- **Edge 90+**
-- **Mobile browsers** (iOS Safari, Chrome Mobile)
-
-## Performance Metrics
-
-- **Load Time**: < 2 seconds on 3G
-- **Lighthouse Score**: 90+ across all categories
-- **Mobile Friendly**: Google Mobile-Friendly Test approved
-- **Accessibility**: WCAG 2.1 AA compliant
-
-## License
-
-This website project follows the same MIT License as SuperClaude v3.
+That's it! 🎉 The installer handles everything: framework files, MCP servers, and Claude Code configuration.
 
 ---
 
-*Built to showcase SuperClaude v3 - A framework that extends Claude Code with specialized commands, personas, and MCP server integration.* 🚀
+### Upgrading from v2? Important!
 
-## Build Information
+- **Clean up first**: Uninstall v2 and delete `SuperClaude/`, `~/.claude/shared/`, and `~/.claude/commands/`.
+- **Key Change**: `/build` is now `/sc:implement` for feature implementation.
+- **Migration**: Replace v2 `/build myFeature` with v3 `/sc:implement myFeature`.
 
-- **Last Updated**: December 2024
-- **Version**: 1.2.0
-- **Framework**: Tailwind CSS + Vanilla JavaScript
-- **Deployment**: Replit Static Hosting
-- **Repository**: [SuperClaude Website](https://github.com/NomenAK/SuperClaude)
+---
+
+## Next Steps: Documentation & Guides
+
+After installation, check out these comprehensive guides to get the most out of SuperClaude v3:
+
+- [**User Guide**](https://github.com/NomenAK/SuperClaude/blob/master/Docs/superclaude-user-guide.md): Complete overview & getting started
+- [**Commands Guide**](https://github.com/NomenAK/SuperClaude/blob/master/Docs/commands-guide.md): All 16 slash commands explained
+- [**Personas Guide**](https://github.com/NomenAK/SuperClaude/blob/master/Docs/personas-guide.md): Understanding the persona system
+- [**Installation Guide**](https://github.com/NomenAK/SuperClaude/blob/master/Docs/installation-guide.md): Detailed installation instructions
+- [**Flags Guide**](https://github.com/NomenAK/SuperClaude/blob/master/Docs/flags-guide.md): Command flags and options
+- [**Contributing**](https://github.com/NomenAK/SuperClaude/blob/master/CONTRIBUTING.md): How to contribute to the project
+
+---
+
+## 16 Essential Commands
+
+### Development
+- `/sc:implement`: Build features
+- `/sc:build`: Compile/package
+- `/sc:design`: UI/UX design
+
+### Analysis
+- `/sc:analyze`: Code analysis
+- `/sc:troubleshoot`: Debug issues
+- `/sc:explain`: Code explanation
+
+### Quality
+- `/sc:improve`: Code enhancement
+- `/sc:test`: Testing suites
+- `/sc:cleanup`: Code cleanup
+
+### Utilities
+- `/sc:document`: Documentation
+- `/sc:git`: Git operations
+- `/sc:estimate`: Time estimates
+- `/sc:task`: Task management
+
+---
+
+## Smart Personas
+
+- 🏗️ **architect**: Systems design and architecture planning
+- 🎨 **frontend**: UI/UX and accessibility focused development
+- ⚙️ **backend**: APIs and infrastructure development
+- 🔍 **analyzer**: Debugging and problem-solving specialist
+- 🛡️ **security**: Security concerns and vulnerability assessment
+- ✍️ **scribe**: Documentation and technical writing
+
+*+ 3 more specialists that jump in when relevant! They don't always pick perfectly, but usually get it right! 😊*
+
+---
+
+## SuperClaude Contributors
+
+Amazing developers who make SuperClaude possible.
+
+[![SuperClaude Contributors](https://contrib.rocks/image?repo=NomenAK/SuperClaude&max=100&columns=20)](https://github.com/NomenAK/SuperClaude/graphs/contributors)
+
+*Loading... contributors and counting! [View all contributors →](https://github.com/NomenAK/SuperClaude/graphs/contributors)*
+
+---
+
+## SuperClaude_Website Contributors
+
+Amazing developers who make the SuperClaude Website possible.
+
+[![SuperClaude Website Contributors](https://contrib.rocks/image?repo=SuperClaude-Org/SuperClaude_Website&max=100&columns=20)](https://github.com/SuperClaude-Org/SuperClaude_Website/graphs/contributors)
+
+- **[NomenAK](https://github.com/NomenAK)**: Project Creator & Lead Developer
+- **[Mithun Gowda B](https://github.com/mithun50)**: Collaborator & Contributor
+- **[Contributors](https://github.com/NomenAK/SuperClaude/graphs/contributors)**: Community Members
+
+---
+
+## Want to Contribute?
+
+We welcome contributions of all kinds! From bug reports to new features, documentation improvements to code reviews.
+
+- [**Report Issues**](https://github.com/NomenAK/SuperClaude/issues)
+- [**Contribute Code**](https://github.com/NomenAK/SuperClaude/blob/master/CONTRIBUTING.md)
+- [**Sponsor Development**](https://github.com/sponsors/NomenAK) ❤️
+
+---
+
+## Frequently Asked Questions
+
+**Why was the hooks system removed?**
+> It was getting complex and buggy. We're redesigning it properly for v4.
+
+**Does this work with other AI assistants?**
+> Currently Claude Code only, but v4 will have broader compatibility.
+
+**Is this stable enough for daily use?**
+> The basic stuff works pretty well, but definitely expect some rough edges since it's a fresh release. Probably fine for experimenting! 🧪
+
+**How does SuperClaude ensure privacy?**
+> SuperClaude runs 100% locally with no third-party servers or data collection. It's open source and MIT licensed.
+
+**What's coming in v4?**
+> We're hoping to work on hooks system redesign, more MCP integrations, better performance, additional personas, and cross-CLI support. No timeline promises though! 😅
+
+---
+
+##
+<div align="center">
+  <a href="https://superclaude-org.github.io/SuperClaude_Website/">
+    <img src="https://superclaude-org.github.io/SuperClaude_Website/assets/images/logo2.png" alt="SuperClaude Logo" width="100">
+  </a>
+  <h3>SuperClaude v3</h3>
+  <p>Advanced Development Framework for Claude Code</p>
+</div>
+
+| Documentation | Community | Resources |
+|---|---|---|
+| [User Guide](https://github.com/NomenAK/SuperClaude/blob/master/Docs/superclaude-user-guide.md) | [GitHub Issues](https://github.com/NomenAK/SuperClaude/issues) | [Changelog](https://github.com/NomenAK/SuperClaude/releases) |
+| [Commands Guide](https://github.com/NomenAK/SuperClaude/blob/master/Docs/commands-guide.md) | [Discussions](https://github.com/NomenAK/SuperClaude/discussions) | [Roadmap](https://github.com/NomenAK/SuperClaude/projects) |
+| [Installation Guide](https://github.com/NomenAK/SuperClaude/blob/master/Docs/installation-guide.md) | [Contributing](https://github.com/NomenAK/SuperClaude/blob/master/CONTRIBUTING.md) | [License](https://opensource.org/licenses/MIT) |
+| [Personas Guide](https://github.com/NomenAK/SuperClaude/blob/master/Docs/personas-guide.md) | [Contributors](https://github.com/NomenAK/SuperClaude/graphs/contributors) | |
+| [Flags Guide](https://github.com/NomenAK/SuperClaude/blob/master/Docs/flags-guide.md) | | |
+
+© 2025 SuperClaude. Released under MIT License.
+
+*Built by developers who got tired of generic responses. Hope you find it useful!* 🙂
